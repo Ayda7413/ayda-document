@@ -18,7 +18,7 @@ from pptx.enum.text import MSO_ANCHOR, PP_ALIGN
 from pptx.oxml.ns import qn
 from pptx.util import Inches, Pt
 
-FONT = "B Nazanin"
+FONT = "Tahoma"
 W, H = 1920, 1080
 
 NAVY = (11, 16, 32)
